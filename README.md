@@ -11,7 +11,7 @@
 ## 开始游戏
 
 1. 下载上方的 `TimePortal-Windows-x64-v37.zip`，将整个 ZIP 解压到一个文件夹。
-2. 打开 `TimePortal-v37`，双击 `TimePortal.exe`。保留旁边的 `TimePortal_Data` 文件夹和其他运行文件。
+2. 运行 `TimePortal-v37/TimePortal.exe`。保留旁边的 `TimePortal_Data` 文件夹和其他运行文件。
 3. 点「开始游戏」进入选关页。第一次玩，建议从「提前与推后」开始，按空格看看两颗球分别在第几秒到达。
 
 ## 观察球路

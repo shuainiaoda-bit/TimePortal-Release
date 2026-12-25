@@ -2,7 +2,7 @@
 
 ## [下载《时间传送门》v37 · Windows 64 位 · 42.6 MiB](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/download/v37/TimePortal-Windows-x64-v37.zip)
 
-完整解压 `TimePortal-Windows-x64-v37.zip`，打开 `TimePortal-v37`，双击 `TimePortal.exe` 即可开始。请保留同目录的 `TimePortal_Data` 和其他运行文件。
+完整解压 `TimePortal-Windows-x64-v37.zip`，运行 `TimePortal-v37/TimePortal.exe` 即可开始。请保留同目录的 `TimePortal_Data` 和其他运行文件。
 
 ## 这一版可以玩什么
 
