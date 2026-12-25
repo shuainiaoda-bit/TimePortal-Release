@@ -1,6 +1,6 @@
 # 时间传送门 · Time Portal
 
-**[下载 Windows 64 位游戏包 · v38 · 42.9 MiB](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/download/v38/TimePortal-Windows-x64-v38.zip)**　[版本说明](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/tag/v38)　[更新日志](CHANGELOG.md)
+**[下载 Windows 64 位游戏包 · v40 · 45.2 MiB](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/download/v40/TimePortal-Windows-x64-v40.zip)**　[版本说明](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/tag/v40)　[更新日志](CHANGELOG.md)
 
 《时间传送门》是一款单人解谜游戏。你需要转动反射镜，调整传送门两端的时差，让小球在指定的时间到达终点。有些终点只开放几秒钟，早到和迟到都算错过。
 
@@ -27,11 +27,21 @@
 
 ![第一关的时空图，青色平面标出当前时刻](images/spacetime.png)
 
+## 布置和试听
+
+![主菜单上的分段环门](images/menu.png)
+
+点传送门，在门旁拖动刻度或直接输入秒数。想找出哪块镜子能转、哪个发射台能微调，点右上角的「器件」。
+
+过门、撞镜子、撞到自己，各有各的声音。在「设置 → 音效试听」里点一行右边的播放键，可以把一次进门和一次出门分开听。选「推荐混搭」可恢复默认组合。
+
+![推荐混搭和四套可选音色](images/sounds.png)
+
 ## 开始游戏
 
-1. 完整解压 `TimePortal-Windows-x64-v38.zip`，保留文件夹里的所有文件。
-2. 双击 `TimePortal-v38/TimePortal.exe`，点「开始游戏」，选择「提前与推后」。
-3. 先按一次空格，看看两个终点各自在第几秒亮起。点「返回布置」，拖动右边的时差滑杆，再试一次。
+1. 完整解压 `TimePortal-Windows-x64-v40.zip`，保留文件夹里的所有文件。
+2. 双击 `TimePortal-v40/TimePortal.exe`，点「开始游戏」，选择「提前与推后」。
+3. 先按一次空格，看看两个终点各自在第几秒亮起。点「返回布置」，点一扇门，拖动门旁的时差刻度，再试一次。
 
 | 操作 | 用途 |
 | --- | --- |
@@ -47,4 +57,6 @@
 
 游戏包里附有「双线实验」和「悖论实验」两张示例地图。在「关卡工坊」里打开「··· → 导入与分享」，从 `Examples` 文件夹选择地图，点「3D 试玩」即可试射。
 
-`Soundtrack` 文件夹里收录了游戏配乐《棱镜》《接力》和《余晖》。
+![在工坊编辑双线实验](images/workshop.png)
+
+`Soundtrack` 文件夹收录了《光刻》《棱镜》《接力》和《余晖》四首配乐。

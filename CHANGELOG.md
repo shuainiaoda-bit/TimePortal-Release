@@ -1,5 +1,20 @@
 # 更新日志
 
+## [下载《时间传送门》v40 · Windows 64 位 · 45.2 MiB](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/download/v40/TimePortal-Windows-x64-v40.zip)
+
+- 选关时可以直接看台面。进关后，点传送门就能在旁边调时差，发射时会收起控件，给球路留出空间。
+- 按钮、镜面反射、穿门和碰撞有了各自的声音。比如撞到自己会响起清亮的一声，两颗球互撞则更低沉。
+- 在「设置 → 音效试听」里，可以整套切换光刻、晶玻、磁锁和气流，也能逐项搭配。点「推荐混搭」即可恢复默认。
+- 新增配乐《光刻》。原有的关卡进度、音量设置和工坊草稿可以继续用。
+
+完整解压 `TimePortal-Windows-x64-v40.zip`，双击 `TimePortal-v40/TimePortal.exe`。请保留同目录的 `TimePortal_Data` 和其他运行文件。
+
+**SHA-256**
+
+```text
+9af0c0a88f182d775d33294822fd219b04f3edbf4c7f3a7d28bc5a89b5f51012
+```
+
 ## [下载《时间传送门》v38 · Windows 64 位 · 42.9 MiB](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/download/v38/TimePortal-Windows-x64-v38.zip)
 
 - 台面换成深蓝光刻方格。布置时看格线对齐器件，推演时格线变淡，方便追踪球路。
