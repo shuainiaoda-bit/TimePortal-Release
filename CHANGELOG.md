@@ -1,5 +1,20 @@
 # 更新日志
 
+## [下载《时间传送门》v38 · Windows 64 位 · 42.9 MiB](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/download/v38/TimePortal-Windows-x64-v38.zip)
+
+- 台面换成深蓝光刻方格。布置时看格线对齐器件，推演时格线变淡，方便追踪球路。
+- 传送门换成分段环门。点一颗飞行中的球，能从第一视角看见内圈的光和门后的出口。
+- 发射台换成涡轮发射器，终点换成环形靶台。原来的门组颜色和终点开放时段保持不变。
+- 工坊里的自定义地图也使用新台面。v37 的关卡进度、设置和工坊草稿可以继续用。
+
+完整解压 `TimePortal-Windows-x64-v38.zip`，双击 `TimePortal-v38/TimePortal.exe`。请保留同目录的 `TimePortal_Data` 和其他运行文件。
+
+**SHA-256**
+
+```text
+04933a65019bdcc116a9df2b721d0a4f4c3192ae50646b3d3f40b265df24121c
+```
+
 ## [下载《时间传送门》v37 · Windows 64 位 · 42.6 MiB](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/download/v37/TimePortal-Windows-x64-v37.zip)
 
 完整解压 `TimePortal-Windows-x64-v37.zip`，运行 `TimePortal-v37/TimePortal.exe` 即可开始。请保留同目录的 `TimePortal_Data` 和其他运行文件。
