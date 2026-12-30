@@ -2,6 +2,25 @@
 
 [游戏主页](README.md) · [安装与操作](README.md#开始游戏) · [全部版本](https://github.com/shuainiaoda-bit/TimePortal-Release/releases)
 
+## [v42 · 时环共振](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/tag/v42)
+
+[下载 Windows 64 位试玩包 · v42 · 38.9 MiB](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/download/v42/TimePortal-Windows-x64-v42.zip)
+
+- 点选器件后，底栏只显示当前工具。移动有落点预览，镜面可正反旋转，发射台可用九宫格微调。
+- 两组传送门共用调时栏。拖动滑杆、点加减按钮或输入整数秒，都能改变时差。
+- 最后一颗球按时抵达后，两圈光晕向中央汇合。归位声响起，镜头轻震，虚化的台面上出现结算面板。
+- 结算时可进下一关、重试或返回主菜单。开启「减少动态效果」可以跳过通关震动和光晕。
+
+**安装与运行**　将 `TimePortal-Windows-x64-v42.zip` 完整解压到单独的文件夹。打开 `TimePortal-v42` 文件夹，双击 `TimePortal.exe`。请保留同目录下的文件和子目录。
+
+原有战役进度和音量设置会继续生效。
+
+**SHA-256**
+
+```text
+c5a7e22ed5e0c26fd7a287b56e03762bf0c5d55076302e7924b8378136a4e8b1
+```
+
 ## [下载《时间传送门》v40 · Windows 64 位 · 45.2 MiB](https://github.com/shuainiaoda-bit/TimePortal-Release/releases/download/v40/TimePortal-Windows-x64-v40.zip)
 
 - 选关时可以直接看台面。进关后，点传送门就能在旁边调时差，发射时会收起控件，给球路留出空间。
